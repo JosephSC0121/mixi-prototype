@@ -1,0 +1,46 @@
+id: c003_swing_trading
+title: Swing Trading
+
+explain_short: >
+  El swing trading busca capturar movimientos de precio que duran días o semanas.
+
+explain_long: >
+  El swing trading es un estilo de trading que se enfoca en movimientos de mercado
+  de corto a mediano plazo. El trader mantiene posiciones abiertas durante varios
+  días o semanas, utilizando análisis técnico para identificar oportunidades.
+
+examples:
+  - >
+    Comprar una acción tras una corrección y venderla días después en un rebote.
+  - >
+    Mantener una posición durante una semana aprovechando una tendencia clara.
+
+common_mistakes:
+  - Confundir swing trading con day trading.
+  - No usar stop loss.
+  - Sobreoperar.
+
+questions:
+  - id: q_c003_1
+    type: mcq
+    prompt: ¿Cuál es el horizonte típico del swing trading?
+    choices:
+      - Minutos
+      - Horas
+      - Días o semanas
+    answer: 2
+
+  - id: q_c003_2
+    type: open
+    prompt: Describe una situación donde el swing trading podría ser apropiado.
+    rubric:
+      must_include:
+        - días
+        - tendencia
+      good_if_mentions:
+        - análisis técnico
+        - rebote
+        - corrección
+    hints:
+      - Piensa en movimientos que no ocurren en minutos.
+      - Imagina una tendencia clara.

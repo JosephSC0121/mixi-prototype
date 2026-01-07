@@ -1,0 +1,38 @@
+id: c002_long_short
+title: Posiciones Long y Short
+
+explain_short: >
+  Una posición long gana si el precio sube; una posición short gana si el precio baja.
+
+explain_long: >
+  En una posición long, el trader compra un activo esperando que su precio aumente.
+  En una posición short, el trader vende un activo que no posee, esperando recomprarlo
+  a un precio menor para obtener ganancia.
+
+examples:
+  - >
+    Long: comprar Bitcoin a $30,000 esperando venderlo más caro.
+  - >
+    Short: vender una acción a $50 esperando recomprarla a $40.
+
+common_mistakes:
+  - Pensar que solo se puede ganar cuando el precio sube.
+  - No entender el riesgo adicional del short.
+
+questions:
+  - id: q_c002_1
+    type: open
+    prompt: Explica con tus propias palabras la diferencia entre una posición long y una short.
+    rubric:
+      must_include:
+        - long
+        - short
+        - subir
+        - bajar
+      good_if_mentions:
+        - comprar
+        - vender
+        - ganancia
+    hints:
+      - Piensa en qué pasa si el precio sube.
+      - ¿Qué ocurre si el precio baja?

@@ -1,0 +1,33 @@
+id: c001_basics
+title: ¿Qué es el trading?
+
+explain_short: >
+  El trading es la compra y venta de activos financieros con el objetivo de
+  obtener ganancias a partir de los movimientos de precio.
+
+explain_long: >
+  El trading consiste en participar en mercados financieros comprando o vendiendo
+  activos como acciones, criptomonedas o divisas. A diferencia de la inversión
+  tradicional, el trading suele enfocarse en horizontes de tiempo más cortos y
+  en aprovechar fluctuaciones de precio.
+
+examples:
+  - >
+    Comprar una acción a $100 y venderla a $110 para obtener una ganancia.
+  - >
+    Vender un activo cuando se espera que su precio baje y recomprarlo más barato.
+
+common_mistakes:
+  - Pensar que el trading es apostar.
+  - Creer que siempre se gana.
+  - Operar sin un plan.
+
+questions:
+  - id: q_c001_1
+    type: mcq
+    prompt: ¿Cuál es el objetivo principal del trading?
+    choices:
+      - Apostar al azar
+      - Obtener ganancias del movimiento de precios
+      - Comprar activos para siempre
+    answer: 1

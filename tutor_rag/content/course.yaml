@@ -1,0 +1,17 @@
+course_id: trading_basics
+title: Introducción al Trading
+description: Fundamentos esenciales para entender cómo funcionan los mercados financieros.
+language: es
+
+concepts:
+  - id: c001_basics
+    title: ¿Qué es el trading?
+    prerequisites: []
+
+  - id: c002_long_short
+    title: Posiciones Long y Short
+    prerequisites: [c001_basics]
+
+  - id: c003_swing_trading
+    title: Swing Trading
+    prerequisites: [c001_basics, c002_long_short]
